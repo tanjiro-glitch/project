@@ -1,0 +1,14 @@
+{
+  "name": "farmdirect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FarmDirect - SIH26033 Direct from Farm to Home",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed",
+    "test:e2e": "node backend/test_e2e_flow.js"
+  }
+}
